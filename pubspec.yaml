@@ -43,7 +43,7 @@ dependencies:
   go_router: ^17.0.1
   
   # UI & Design
-  google_fonts: ^6.1.0
+  google_fonts: ^8.0.1
   
   # Data & Storage
   shared_preferences: ^2.2.2
