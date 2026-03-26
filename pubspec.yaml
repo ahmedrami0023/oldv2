@@ -46,7 +46,7 @@ dependencies:
   google_fonts: ^6.1.0
   
   # Data & Storage
-  shared_preferences: ^2.2.2
+  shared_preferences: ^2.5.5
   
   # Utilities
   intl: ^0.20.2
